@@ -6,14 +6,13 @@ class AssetRepository {
         return rows;
     }
 
-    async createReservation(userId, assetId, startTime, endTime, status) {
+    async createReservation(userId, assetId, date, startTime, endTime, status) {
         const [result] = await db.execute(
-            'INSERT INTO reservations (user_id, asset_id, start_time, end_time, status) VALUES (?, ?, ?, ?, ?)',
-            [userId, assetId, startTime, endTime, status]
+            'INSERT INTO reservations (user_id, asset_id, reservation_date, start_time, end_time, status) VALUES (?, ?, ?, ?, ?, ?)',
+            [userId, assetId, date, startTime, endTime, status]
         );
         return result.insertId;
     }
 }
 
-// CRITICAL: Ensure 'new' is present here as well!
 module.exports = new AssetRepository();

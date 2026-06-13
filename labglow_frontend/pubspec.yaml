@@ -1,5 +1,5 @@
-name: labglow_frontend
-description: "Enterprise University Asset Management Ecosystem Layer."
+name: labglow
+description: SZABIST Lab Equipment Leasing System
 publish_to: 'none'
 version: 1.0.0+1
 

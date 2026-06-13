@@ -2,16 +2,21 @@ const jwt = require('jsonwebtoken');
 
 module.exports = (req, res, next) => {
     const authHeader = req.headers['authorization'];
-    if (!authHeader) return res.status(401).json({ message: 'Access Denied: No Token Supplied' });
+    if (!authHeader) {
+        return res.status(401).json({ message: 'Access Denied: No token provided.' });
+    }
 
-    const token = authHeader.split(' ')[1];
-    if (!token) return res.status(401).json({ message: 'Malformed Token Construction' });
+    const parts = authHeader.split(' ');
+    if (parts.length !== 2 || parts[0] !== 'Bearer') {
+        return res.status(401).json({ message: 'Access Denied: Malformed token.' });
+    }
 
+    const token = parts[1];
     try {
-        const verified = jwt.verify(token, process.env.JWT_SECRET);
+        const verified = jwt.verify(token, process.env.JWT_SECRET || 'super_secret_labglow_key_2026');
         req.user = verified;
         next();
     } catch (err) {
-        res.status(403).json({ message: 'Session Expired / Invalid Cryptographic Token Signature' });
+        return res.status(403).json({ message: 'Session expired or invalid token. Please log in again.' });
     }
 };

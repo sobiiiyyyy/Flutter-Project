@@ -4,7 +4,161 @@
     <option name="autoReloadType" value="NONE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="423ac782-f658-4ef7-b2a2-7b78c0e1a093" name="Changes" comment="" />
+    <list default="true" id="423ac782-f658-4ef7-b2a2-7b78c0e1a093" name="Changes" comment="">
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/.bin/bcrypt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/.bin/bcrypt.cmd" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/.bin/bcrypt.ps1" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/.package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/.package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/accepts/HISTORY.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/accepts/HISTORY.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/accepts/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/accepts/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/accepts/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/accepts/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/accepts/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/accepts/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/bcryptjs/LICENSE" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/bcryptjs/LICENSE" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/bcryptjs/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/bcryptjs/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/bcryptjs/bin/bcrypt" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/bcryptjs/bin/bcrypt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/bcryptjs/index.d.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/bcryptjs/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/bcryptjs/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/bcryptjs/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/bcryptjs/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/bcryptjs/types.d.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/bcryptjs/umd/index.d.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/bcryptjs/umd/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/bcryptjs/umd/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/bcryptjs/umd/types.d.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/body-parser/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/body-parser/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/body-parser/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/body-parser/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/body-parser/lib/read.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/body-parser/lib/read.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/body-parser/lib/types/json.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/body-parser/lib/types/json.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/body-parser/lib/types/raw.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/body-parser/lib/types/raw.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/body-parser/lib/types/text.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/body-parser/lib/types/text.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/body-parser/lib/types/urlencoded.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/body-parser/lib/types/urlencoded.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/body-parser/lib/utils.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/body-parser/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/body-parser/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/content-disposition/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/content-disposition/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/content-disposition/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/content-disposition/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/content-disposition/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/content-disposition/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/cookie-signature/History.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/cookie-signature/History.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/cookie-signature/LICENSE" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/cookie-signature/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/cookie-signature/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/cookie-signature/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/cookie-signature/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/cookie-signature/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/cookie-signature/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/debug/LICENSE" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/debug/LICENSE" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/debug/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/debug/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/debug/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/debug/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/debug/src/browser.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/debug/src/browser.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/debug/src/common.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/debug/src/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/debug/src/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/debug/src/node.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/debug/src/node.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/dotenv/CHANGELOG.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/dotenv/CHANGELOG.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/dotenv/README-es.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/dotenv/README-es.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/dotenv/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/dotenv/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/dotenv/lib/main.d.ts" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/dotenv/lib/main.d.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/dotenv/lib/main.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/dotenv/lib/main.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/dotenv/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/dotenv/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/dotenv/skills/dotenv/SKILL.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/dotenv/skills/dotenvx/SKILL.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/express/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/express/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/express/lib/application.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/express/lib/application.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/express/lib/express.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/express/lib/express.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/express/lib/request.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/express/lib/request.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/express/lib/response.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/express/lib/response.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/express/lib/utils.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/express/lib/utils.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/express/lib/view.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/express/lib/view.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/express/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/express/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/finalhandler/HISTORY.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/finalhandler/HISTORY.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/finalhandler/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/finalhandler/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/finalhandler/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/finalhandler/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/finalhandler/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/finalhandler/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/fresh/HISTORY.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/fresh/HISTORY.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/fresh/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/fresh/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/fresh/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/fresh/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/fresh/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/fresh/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/is-promise/LICENSE" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/is-promise/index.d.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/is-promise/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/is-promise/index.mjs" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/is-promise/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/is-promise/readme.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/media-typer/HISTORY.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/media-typer/HISTORY.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/media-typer/LICENSE" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/media-typer/LICENSE" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/media-typer/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/media-typer/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/media-typer/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/media-typer/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/media-typer/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/media-typer/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/merge-descriptors/index.d.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/merge-descriptors/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/merge-descriptors/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/merge-descriptors/license" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/merge-descriptors/license" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/merge-descriptors/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/merge-descriptors/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/merge-descriptors/readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/merge-descriptors/readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/mime-db/HISTORY.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/mime-db/HISTORY.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/mime-db/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/mime-db/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/mime-db/db.json" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/mime-db/db.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/mime-db/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/mime-db/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/mime-types/HISTORY.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/mime-types/HISTORY.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/mime-types/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/mime-types/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/mime-types/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/mime-types/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/mime-types/mimeScore.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/mime-types/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/mime-types/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/negotiator/HISTORY.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/negotiator/HISTORY.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/negotiator/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/negotiator/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/negotiator/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/negotiator/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/negotiator/lib/encoding.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/negotiator/lib/encoding.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/negotiator/lib/mediaType.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/negotiator/lib/mediaType.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/negotiator/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/negotiator/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/once/LICENSE" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/once/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/once/once.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/once/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/path-to-regexp/Readme.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/path-to-regexp/Readme.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/path-to-regexp/dist/index.d.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/path-to-regexp/dist/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/path-to-regexp/dist/index.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/path-to-regexp/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/path-to-regexp/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/raw-body/index.d.ts" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/raw-body/index.d.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/raw-body/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/raw-body/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/router/HISTORY.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/router/LICENSE" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/router/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/router/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/router/lib/layer.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/router/lib/route.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/router/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/send/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/send/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/send/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/send/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/send/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/send/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/serve-static/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/serve-static/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/serve-static/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/serve-static/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/serve-static/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/serve-static/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/type-is/HISTORY.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/type-is/HISTORY.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/type-is/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/type-is/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/type-is/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/type-is/index.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/type-is/node_modules/content-type/LICENSE" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/type-is/node_modules/content-type/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/type-is/node_modules/content-type/dist/index.d.ts" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/type-is/node_modules/content-type/dist/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/type-is/node_modules/content-type/dist/index.js.map" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/type-is/node_modules/content-type/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/type-is/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/node_modules/type-is/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/wrappy/LICENSE" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/wrappy/README.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/wrappy/package.json" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/node_modules/wrappy/wrappy.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/src/config/db.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/src/config/db.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/src/controllers/assetController.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/src/controllers/assetController.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/src/controllers/authController.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/src/controllers/authController.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/src/middleware/authMiddleware.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/src/middleware/authMiddleware.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/src/repositories/assetRepo.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/src/repositories/assetRepo.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_backend/src/repositories/userRepo.js" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_backend/src/repositories/userRepo.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_frontend/lib/admin_panel.dart" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_frontend/lib/admin_panel.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_frontend/lib/api_service.dart" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_frontend/lib/api_service.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_frontend/lib/dashboard_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_frontend/lib/dashboard_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_frontend/lib/login_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_frontend/lib/login_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_frontend/lib/main.dart" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_frontend/lib/main.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_frontend/lib/signup_screen.dart" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_frontend/lib/signup_screen.dart" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/labglow_frontend/pubspec.yaml" beforeDir="false" afterPath="$PROJECT_DIR$/labglow_frontend/pubspec.yaml" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -13,10 +167,13 @@
   <component name="ClangdSettings">
     <option name="formatViaClangd" value="false" />
   </component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "customColor": "",
-  "associatedIndex": 4
-}]]></component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 4
+}</component>
   <component name="ProjectId" id="3Ejq4Pnz28wZCjDlslwFeAhtc4g" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -31,7 +188,9 @@
     "cf.first.check.clang-format": "false",
     "cidr.known.project.marker": "true",
     "dart.analysis.tool.window.visible": "false",
+    "git-widget-placeholder": "main",
     "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/sohai/StudioProjects/labglow_project",
     "settings.editor.selected.configurable": "AndroidSdkUpdater",
     "show.migrate.to.gradle.popup": "false"
   }
